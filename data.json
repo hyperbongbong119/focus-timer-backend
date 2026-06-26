@@ -1,0 +1,21 @@
+{
+  "subjects": [
+    {
+      "id": 1,
+      "name": "Work"
+    },
+    {
+      "id": 2,
+      "name": "Reading"
+    },
+    {
+      "id": 3,
+      "name": "Study"
+    },
+    {
+      "id": 4,
+      "name": "하루"
+    }
+  ],
+  "sessions": []
+}
